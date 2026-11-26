@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # My Data Science Journey with TS Academy
 
 This is the beginning of my journey learning Data Science with TS Academy.
@@ -21,6 +20,3 @@ Python, NumPy, Pandas, Jupyter Notebook, VS Code, Git
 
 ## Follow along
 I'll update this repo as I move through each module. Stay tuned!
-=======
-# data-science-cohort
->>>>>>> a4a7a74388b4924d8b66a4d90089b50c6c38226a

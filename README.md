@@ -13,6 +13,7 @@ The data is not stored in this repository. To run the notebooks:
 1. Download `Superstore.csv` from Kaggle.
 2. Create a folder named `Data_sets` next to the notebooks folder.
 3. Place the file inside it.
+4. While working on git bash, i discoverd  that it uses forward slash in path not backward slash like powershell
 
 ## Tools
 Python, NumPy, Pandas, Jupyter Notebook, VS Code, Git
